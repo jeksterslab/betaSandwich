@@ -28,9 +28,9 @@ LazyData: true
 Roxygen: list(markdown = TRUE)
 Depends: R (>= 3.5.0)
 Suggests: knitr, rmarkdown, testthat
-Config/roxygen2/version: 8.1.1.9000
+Config/roxygen2/version: 8.1.2.9000
 NeedsCompilation: no
-Packaged: 2026-12-03 04:49:43 UTC; root
+Packaged: 2026-12-04 05:26:49 UTC; root
 Author: Ivan Jacob Agaloos Pesigan [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0003-4818-8420>)
 Maintainer: Ivan Jacob Agaloos Pesigan <r.jeksterslab@gmail.com>
