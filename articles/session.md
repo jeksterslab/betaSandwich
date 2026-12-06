@@ -34,7 +34,7 @@
 `#> `\
 `#> loaded via a namespace (and not attached):`\
 `#> [1] compiler_4.6.2  cli_3.6.6.9000  tools_4.6.2     otel_0.3.0     `\
-`#> [5] rProject_0.0.90 knitr_1.52      xfun_0.63       rlang_1.3.0    `\
+`#> [5] rProject_0.0.91 knitr_1.52      xfun_0.63       rlang_1.3.0    `\
 `#> [9] evaluate_1.0.5`
 
 ## Packages
@@ -43,7 +43,7 @@
 `utils``::`[`installed.packages`](https://rdrr.io/r/utils/installed.packages.html)`(``)``[``, `[`c`](https://rdrr.io/r/base/c.html)`(``"Package"``, ``"Version"``)``]`\
 `#>                   Package             Version     `\
 `#> betaSandwich      "betaSandwich"      "1.1.0"     `\
-`#> rProject          "rProject"          "0.0.90"    `\
+`#> rProject          "rProject"          "0.0.91"    `\
 `#> abind             "abind"             "1.4-8"     `\
 `#> Amelia            "Amelia"            "1.8.3"     `\
 `#> arm               "arm"               "1.15-4"    `\
@@ -139,7 +139,7 @@
 `#> fdrtool           "fdrtool"           "1.2.18"    `\
 `#> fds               "fds"               "2.0"       `\
 `#> filelock          "filelock"          "1.0.3"     `\
-`#> fitVARMxID        "fitVARMxID"        "1.0.8"     `\
+`#> fitVARMxID        "fitVARMxID"        "1.1.0"     `\
 `#> FNN               "FNN"               "1.1.4.1"   `\
 `#> fontawesome       "fontawesome"       "0.5.3"     `\
 `#> forcats           "forcats"           "1.0.1"     `\
@@ -177,7 +177,7 @@
 `#> gtable            "gtable"            "0.3.6"     `\
 `#> gtools            "gtools"            "3.9.5"     `\
 `#> hardhat           "hardhat"           "1.4.4"     `\
-`#> haven             "haven"             "2.5.5"     `\
+`#> haven             "haven"             "2.6.0"     `\
 `#> hdrcde            "hdrcde"            "3.5.0"     `\
 `#> here              "here"              "1.0.2"     `\
 `#> highr             "highr"             "0.12"      `\
@@ -330,14 +330,14 @@
 `#> rhdf5filters      "rhdf5filters"      "1.26.0"    `\
 `#> Rhdf5lib          "Rhdf5lib"          "2.2.0"     `\
 `#> rhub              "rhub"              "2.0.1"     `\
-`#> rjags             "rjags"             "5-5"       `\
+`#> rjags             "rjags"             "5-6"       `\
 `#> rlang             "rlang"             "1.3.0"     `\
 `#> RMariaDB          "RMariaDB"          "1.4.0"     `\
 `#> rmarkdown         "rmarkdown"         "2.32"      `\
 `#> roxygen2          "roxygen2"          "8.1.2.9000"`\
 `#> rpf               "rpf"               "1.0.15"    `\
 `#> RPostgres         "RPostgres"         "1.4.10"    `\
-`#> rProject          "rProject"          "0.0.89"    `\
+`#> rProject          "rProject"          "0.0.91"    `\
 `#> rprojroot         "rprojroot"         "2.1.1"     `\
 `#> rsample           "rsample"           "1.3.2"     `\
 `#> RSQLite           "RSQLite"           "3.54.1"    `\
@@ -372,7 +372,7 @@
 `#> styler            "styler"            "1.11.0"    `\
 `#> symSEM            "symSEM"            "0.4"       `\
 `#> sys               "sys"               "3.4.3"     `\
-`#> systemfonts       "systemfonts"       "1.3.4"     `\
+`#> systemfonts       "systemfonts"       "1.3.5"     `\
 `#> tailor            "tailor"            "0.1.0"     `\
 `#> tensorA           "tensorA"           "0.36.2.1"  `\
 `#> testthat          "testthat"          "3.3.2"     `\
@@ -401,7 +401,7 @@
 `#> vroom             "vroom"             "1.7.1"     `\
 `#> waldo             "waldo"             "0.6.2"     `\
 `#> warp              "warp"              "0.2.3"     `\
-`#> watcher           "watcher"           "0.2.2"     `\
+`#> watcher           "watcher"           "0.2.3"     `\
 `#> whisker           "whisker"           "0.4.1"     `\
 `#> whoami            "whoami"            "1.3.0"     `\
 `#> withr             "withr"             "3.0.3"     `\
@@ -463,7 +463,7 @@
     #> Socket(s):                               1
     #> Stepping:                                0
     #> Frequency boost:                         enabled
-    #> CPU(s) scaling MHz:                      58%
+    #> CPU(s) scaling MHz:                      64%
     #> CPU max MHz:                             5060.9761
     #> CPU min MHz:                             1219.5129
     #> BogoMIPS:                                4990.76
@@ -498,6 +498,6 @@
 ## Memory
 
     #>                total        used        free      shared  buff/cache   available
-    #> Mem:            44Gi       2.8Gi        29Gi        13Mi        12Gi        41Gi
+    #> Mem:            44Gi       3.6Gi        17Gi        13Mi        24Gi        40Gi
     #> Swap:           22Gi          0B        22Gi
-    #> Total:          66Gi       2.8Gi        52Gi
+    #> Total:          66Gi       3.6Gi        40Gi
