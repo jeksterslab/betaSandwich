@@ -8,9 +8,10 @@
   f-squared (global and local), with normal-theory, ADF, or HC standard
   errors, as in betaMC and betaNB.
 - `RSqBetaSandwich()` is removed. Use `RSqSandwich()`, which gives the same
-  estimates and standard errors; its intervals and tests use the normal
-  distribution, as the other functions do, and its estimates are named
-  `rsq` and `adj`.
+  estimates. Its standard errors are larger, because those of
+  `RSqBetaSandwich()` were too small (see "Patch"). Its intervals and tests
+  use the normal distribution, as the other functions do, and its estimates
+  are named `rsq` and `adj`.
 - The new functions and `DiffBetaSandwich()` return objects of class
   `essandwich` with one set of methods. `DiffBetaSandwich()` objects also
   keep the class `diffbetasandwich`.
@@ -33,7 +34,10 @@
   once and uses `crossprod()`; the results are unchanged.
 
 - Fixed the standard error of R-squared in `RSqBetaSandwich()`, which was
-  about three times too small for every covariance type. With R-squared
+  too small for every covariance type, more so for a small R-squared (by a
+  factor of about 2 for an R-squared of .80, 3 for .24, and 8 for .03 in
+  three data sets). Intervals from earlier versions were too narrow. The
+  corrected standard error is in `RSqSandwich()`. With R-squared
   as a parameter, the variance of y is beta' Sigma_X beta / R-squared, so
   its derivatives with respect to beta and Sigma_X are now divided by
   R-squared.
