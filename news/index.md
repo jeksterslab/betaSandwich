@@ -16,9 +16,10 @@
   in betaMC and betaNB.
 - `RSqBetaSandwich()` is removed. Use
   [`RSqSandwich()`](https://jeksterslab.github.io/betaSandwich/reference/RSqSandwich.md),
-  which gives the same estimates and standard errors; its intervals and
-  tests use the normal distribution, as the other functions do, and its
-  estimates are named `rsq` and `adj`.
+  which gives the same estimates. Its standard errors are larger,
+  because those of `RSqBetaSandwich()` were too small (see “Patch”). Its
+  intervals and tests use the normal distribution, as the other
+  functions do, and its estimates are named `rsq` and `adj`.
 - The new functions and
   [`DiffBetaSandwich()`](https://jeksterslab.github.io/betaSandwich/reference/DiffBetaSandwich.md)
   return objects of class `essandwich` with one set of methods.
@@ -49,10 +50,14 @@
   results are unchanged.
 
 - Fixed the standard error of R-squared in `RSqBetaSandwich()`, which
-  was about three times too small for every covariance type. With
-  R-squared as a parameter, the variance of y is beta’ Sigma_X beta /
-  R-squared, so its derivatives with respect to beta and Sigma_X are now
-  divided by R-squared.
+  was too small for every covariance type, more so for a small R-squared
+  (by a factor of about 2 for an R-squared of .80, 3 for .24, and 8 for
+  .03 in three data sets). Intervals from earlier versions were too
+  narrow. The corrected standard error is in
+  [`RSqSandwich()`](https://jeksterslab.github.io/betaSandwich/reference/RSqSandwich.md).
+  With R-squared as a parameter, the variance of y is beta’ Sigma_X beta
+  / R-squared, so its derivatives with respect to beta and Sigma_X are
+  now divided by R-squared.
 
 - The internal copies from linearAlgebra 0.0.5 (a faster duplication
   matrix and its inverse) and processLM 0.0.11 are current; the results
