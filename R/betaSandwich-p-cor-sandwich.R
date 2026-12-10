@@ -83,8 +83,10 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich pcor
 #' @export
-PCorSandwich <- function(object,
-                         alpha = c(0.05, 0.01, 0.001)) {
+PCorSandwich <- function(
+  object,
+  alpha = c(0.05, 0.01, 0.001)
+) {
   .CheckSandwich(
     object = object,
     p_min = 2

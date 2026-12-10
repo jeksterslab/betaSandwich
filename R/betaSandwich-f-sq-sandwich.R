@@ -93,8 +93,10 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich fsq
 #' @export
-FSqSandwich <- function(object,
-                        alpha = c(0.05, 0.01, 0.001)) {
+FSqSandwich <- function(
+  object,
+  alpha = c(0.05, 0.01, 0.001)
+) {
   .CheckSandwich(object = object)
   lm_process <- object$lm_process
   rhocapx <- lm_process$rhocap[

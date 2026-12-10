@@ -1,9 +1,7 @@
 ## ---- test-betaSandwich-r-sq-sandwich
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol) {
+  FUN = function(i, text, tol) {
     testthat::skip_on_cran()
     message(text)
 
@@ -26,22 +24,6 @@ lapply(
           formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP,
           data = df
         )
-        ############################################################
-        # coverage #################################################
-        ############################################################
-        lm_process <- .ProcessLM(object = object)
-        .JacVechSigmaWRTTheta(
-          beta = lm_process$beta,
-          sigmacapx = lm_process$sigmacap[
-            2:lm_process$k,
-            2:lm_process$k,
-            drop = TRUE
-          ],
-          q = lm_process$q,
-          p = lm_process$p,
-          rsq = NULL
-        )
-        ############################################################
         r_sq <- summary(object = object)$r.squared
         adj <- summary(object = object)$adj.r.squared
         mvn <- RSqSandwich(object = BetaN(object = object))

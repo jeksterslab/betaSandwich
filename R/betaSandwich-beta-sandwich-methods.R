@@ -37,10 +37,12 @@
 #'
 #' @keywords methods
 #' @export
-print.betasandwich <- function(x,
-                               alpha = NULL,
-                               digits = 4,
-                               ...) {
+print.betasandwich <- function(
+  x,
+  alpha = NULL,
+  digits = 4,
+  ...
+) {
   print.summary.betasandwich(
     x = summary.betasandwich(
       object = x,
@@ -102,10 +104,12 @@ print.betasandwich <- function(x,
 #'
 #' @keywords methods
 #' @export
-summary.betasandwich <- function(object,
-                                 alpha = NULL,
-                                 digits = 4,
-                                 ...) {
+summary.betasandwich <- function(
+  object,
+  alpha = NULL,
+  digits = 4,
+  ...
+) {
   ci <- .BetaCI(
     object = object,
     alpha = alpha
@@ -137,8 +141,10 @@ summary.betasandwich <- function(object,
 #' @noRd
 #' @keywords internal
 #' @exportS3Method print summary.betasandwich
-print.summary.betasandwich <- function(x,
-                                       ...) {
+print.summary.betasandwich <- function(
+  x,
+  ...
+) {
   print_summary <- attr(
     x = x,
     which = "print_summary"
@@ -187,8 +193,10 @@ print.summary.betasandwich <- function(x,
 #'
 #' @keywords methods
 #' @export
-vcov.betasandwich <- function(object,
-                              ...) {
+vcov.betasandwich <- function(
+  object,
+  ...
+) {
   object$vcov[
     seq_len(length.out = object$lm_process$p),
     seq_len(length.out = object$lm_process$p),
@@ -223,8 +231,10 @@ vcov.betasandwich <- function(object,
 #'
 #' @keywords methods
 #' @export
-coef.betasandwich <- function(object,
-                              ...) {
+coef.betasandwich <- function(
+  object,
+  ...
+) {
   object$est
 }
 
@@ -262,10 +272,12 @@ coef.betasandwich <- function(object,
 #'
 #' @keywords methods
 #' @export
-confint.betasandwich <- function(object,
-                                 parm = NULL,
-                                 level = 0.95,
-                                 ...) {
+confint.betasandwich <- function(
+  object,
+  parm = NULL,
+  level = 0.95,
+  ...
+) {
   if (is.null(x = parm)) {
     parm <- seq_len(length.out = object$lm_process$p)
   }

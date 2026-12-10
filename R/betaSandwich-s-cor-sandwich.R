@@ -79,8 +79,10 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich scor
 #' @export
-SCorSandwich <- function(object,
-                         alpha = c(0.05, 0.01, 0.001)) {
+SCorSandwich <- function(
+  object,
+  alpha = c(0.05, 0.01, 0.001)
+) {
   .CheckSandwich(
     object = object,
     p_min = 2

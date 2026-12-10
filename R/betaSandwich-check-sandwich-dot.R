@@ -9,8 +9,10 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich internal
 #' @noRd
-.CheckSandwich <- function(object,
-                           p_min = 1) {
+.CheckSandwich <- function(
+  object,
+  p_min = 1
+) {
   stopifnot(
     inherits(
       x = object,

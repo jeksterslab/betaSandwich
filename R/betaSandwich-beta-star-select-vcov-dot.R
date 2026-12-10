@@ -20,10 +20,12 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich internal
 #' @noRd
-.BetaStarSelectVCov <- function(vcov,
-                                lm_process,
-                                std_y = TRUE,
-                                std_x = rep(x = TRUE, times = lm_process$p)) {
+.BetaStarSelectVCov <- function(
+  vcov,
+  lm_process,
+  std_y = TRUE,
+  std_x = rep(x = TRUE, times = lm_process$p)
+) {
   p <- lm_process$p
   if (std_y && all(std_x)) {
     out <- vcov[

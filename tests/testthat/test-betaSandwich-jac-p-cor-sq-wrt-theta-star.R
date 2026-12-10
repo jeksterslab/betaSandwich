@@ -1,9 +1,7 @@
 ## ---- test-betaSandwich-jac-p-cor-sq-wrt-theta-star
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol) {
+  FUN = function(i, text, tol) {
     testthat::skip_on_cran()
     message(text)
 

@@ -1,10 +1,7 @@
 ## ---- test-external-betaSandwich-diff-mlm
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 n,
-                 tol) {
+  FUN = function(i, text, n, tol) {
     set.seed(seed = 42)
     message(text)
     if (!exists(x = "nas1982")) {
@@ -29,7 +26,10 @@ lapply(
         empirical = TRUE
       )
     )
-    object <- stats::lm(formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP, data = df)
+    object <- stats::lm(
+      formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP,
+      data = df
+    )
     sandwich <- BetaHC(object = object, type = "hc0")
     diff <- DiffBetaSandwich(object = sandwich)
     ci <- stats::confint(object = diff)
@@ -61,7 +61,8 @@ lapply(
         testthat::expect_true(
           object = all(
             abs(
-              x = sqrt(x = diag(x = stats::vcov(object = diff))) - std[11:13, "se"]
+              x = sqrt(x = diag(x = stats::vcov(object = diff))) -
+                std[11:13, "se"]
             ) <= tol
           )
         )

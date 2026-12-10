@@ -24,8 +24,10 @@
 #' @family Structure of Regression Functions
 #' @keywords strRegression internal
 #' @noRd
-.JacDeltaRSqWRTThetaStar <- function(betastar,
-                                     rhocapx) {
+.JacDeltaRSqWRTThetaStar <- function(
+  betastar,
+  rhocapx
+) {
   scor <- betastar / sqrt(
     x = diag(
       x = chol2inv(

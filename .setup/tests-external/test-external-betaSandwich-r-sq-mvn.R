@@ -1,10 +1,7 @@
 ## ---- test-external-betaSandwich-r-sq-mvn
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 n,
-                 tol) {
+  FUN = function(i, text, n, tol) {
     set.seed(seed = 42)
     message(text)
     if (!exists(x = "nas1982")) {
@@ -29,7 +26,10 @@ lapply(
         empirical = TRUE
       )
     )
-    object <- stats::lm(formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP, data = df)
+    object <- stats::lm(
+      formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP,
+      data = df
+    )
     sandwich <- BetaN(object = object)
     rsq <- RSqSandwich(object = sandwich)
     ci <- stats::confint(object = rsq)
@@ -37,7 +37,11 @@ lapply(
       "QUALITY ~ NARTIC + PCTGRT + PCTSUPP;",
       "QUALITY ~~ sigmasq * QUALITY;",
       "rsq := 1 - sigmasq;",
-      "adj := 1 - ((", n, " - 1) / (", n, " - 4)) * (1 - rsq)"
+      "adj := 1 - ((",
+      n,
+      " - 1) / (",
+      n,
+      " - 4)) * (1 - rsq)"
     )
     lav <- lavaan::sem(
       model = model,
@@ -63,7 +67,8 @@ lapply(
         testthat::expect_true(
           object = all(
             abs(
-              x = sqrt(x = diag(x = stats::vcov(object = rsq))) - std[11:12, "se"]
+              x = sqrt(x = diag(x = stats::vcov(object = rsq))) -
+                std[11:12, "se"]
             ) <= tol
           )
         )

@@ -32,12 +32,14 @@
 #' @family Derivatives Functions
 #' @keywords strRegression derivatives internal
 #' @noRd
-.JacVechSigmaWRTThetaStar <- function(betastar,
-                                      sigmay,
-                                      sigmax,
-                                      rhocapx,
-                                      q,
-                                      p) {
+.JacVechSigmaWRTThetaStar <- function(
+  betastar,
+  sigmay,
+  sigmax,
+  rhocapx,
+  q,
+  p
+) {
   dsigmax <- diag(x = p)
   diag(x = dsigmax) <- sigmax
   dsigmax

@@ -39,10 +39,12 @@
 #'
 #' @keywords methods
 #' @export
-print.essandwich <- function(x,
-                             alpha = NULL,
-                             digits = 4,
-                             ...) {
+print.essandwich <- function(
+  x,
+  alpha = NULL,
+  digits = 4,
+  ...
+) {
   print.summary.essandwich(
     x = summary.essandwich(
       object = x,
@@ -105,10 +107,12 @@ print.essandwich <- function(x,
 #'
 #' @keywords methods
 #' @export
-summary.essandwich <- function(object,
-                               alpha = NULL,
-                               digits = 4,
-                               ...) {
+summary.essandwich <- function(
+  object,
+  alpha = NULL,
+  digits = 4,
+  ...
+) {
   ci <- .ESSandwichCI(
     object = object,
     alpha = alpha
@@ -173,8 +177,10 @@ summary.essandwich <- function(object,
 #'
 #' @keywords methods
 #' @export
-print.summary.essandwich <- function(x,
-                                     ...) {
+print.summary.essandwich <- function(
+  x,
+  ...
+) {
   print_summary <- attr(
     x = x,
     which = "print_summary"
@@ -238,8 +244,10 @@ print.summary.essandwich <- function(x,
 #'
 #' @keywords methods
 #' @export
-vcov.essandwich <- function(object,
-                            ...) {
+vcov.essandwich <- function(
+  object,
+  ...
+) {
   object$vcov
 }
 
@@ -273,8 +281,10 @@ vcov.essandwich <- function(object,
 #'
 #' @keywords methods
 #' @export
-coef.essandwich <- function(object,
-                            ...) {
+coef.essandwich <- function(
+  object,
+  ...
+) {
   object$est
 }
 
@@ -315,10 +325,12 @@ coef.essandwich <- function(object,
 #'
 #' @keywords methods
 #' @export
-confint.essandwich <- function(object,
-                               parm = NULL,
-                               level = 0.95,
-                               ...) {
+confint.essandwich <- function(
+  object,
+  parm = NULL,
+  level = 0.95,
+  ...
+) {
   if (is.null(x = parm)) {
     parm <- seq_along(
       along.with = object$est

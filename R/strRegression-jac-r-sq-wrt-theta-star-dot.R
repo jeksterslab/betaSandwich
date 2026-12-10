@@ -31,8 +31,10 @@
 #' @family Structure of Regression Functions
 #' @keywords strRegression internal
 #' @noRd
-.JacRSqWRTThetaStar <- function(betastar,
-                                rhocapx) {
+.JacRSqWRTThetaStar <- function(
+  betastar,
+  rhocapx
+) {
   p <- length(x = betastar)
   lower <- which(
     x = lower.tri(x = rhocapx),

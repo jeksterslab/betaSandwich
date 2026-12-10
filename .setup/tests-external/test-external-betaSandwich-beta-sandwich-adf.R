@@ -1,10 +1,7 @@
 ## ---- test-external-betaSandwich-beta-sandwich-adf
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 n,
-                 tol) {
+  FUN = function(i, text, n, tol) {
     set.seed(seed = 42)
     message(text)
     if (!exists(x = "nas1982")) {
@@ -29,7 +26,10 @@ lapply(
         empirical = TRUE
       )
     )
-    object <- stats::lm(formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP, data = df)
+    object <- stats::lm(
+      formula = QUALITY ~ NARTIC + PCTGRT + PCTSUPP,
+      data = df
+    )
     delta <- BetaADF(object = object)
     ci <- stats::confint(object = delta)
     model <- "QUALITY ~ b1 * NARTIC + b2 * PCTGRT + b3 * PCTSUPP"
@@ -57,7 +57,8 @@ lapply(
         testthat::expect_true(
           object = all(
             abs(
-              x = sqrt(x = diag(x = stats::vcov(object = delta))) - std[1:3, "se"]
+              x = sqrt(x = diag(x = stats::vcov(object = delta))) -
+                std[1:3, "se"]
             ) <= tol
           )
         )
