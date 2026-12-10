@@ -56,13 +56,15 @@
 #' @family Wald Confidence Intervals Functions
 #' @keywords wald ci internal
 #' @noRd
-.CIWald <- function(est,
-                    se,
-                    theta = 0,
-                    alpha = c(0.05, 0.01, 0.001),
-                    z = FALSE,
-                    df,
-                    test = FALSE) {
+.CIWald <- function(
+  est,
+  se,
+  theta = 0,
+  alpha = c(0.05, 0.01, 0.001),
+  z = FALSE,
+  df,
+  test = FALSE
+) {
   probs <- .ProbsofAlpha(alpha = alpha)
   stat <- (est - theta) / se
   if (z) {

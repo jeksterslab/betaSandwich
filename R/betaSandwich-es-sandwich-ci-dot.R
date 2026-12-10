@@ -13,8 +13,10 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich ci internal
 #' @noRd
-.ESSandwichCI <- function(object,
-                          alpha = NULL) {
+.ESSandwichCI <- function(
+  object,
+  alpha = NULL
+) {
   if (is.null(x = alpha)) {
     alpha <- object$args$alpha
   }

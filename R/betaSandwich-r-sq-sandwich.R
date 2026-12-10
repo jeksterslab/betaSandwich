@@ -77,8 +77,10 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich rsq
 #' @export
-RSqSandwich <- function(object,
-                        alpha = c(0.05, 0.01, 0.001)) {
+RSqSandwich <- function(
+  object,
+  alpha = c(0.05, 0.01, 0.001)
+) {
   .CheckSandwich(object = object)
   lm_process <- object$lm_process
   jcap <- .JacRSqWRTThetaStar(

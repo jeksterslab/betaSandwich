@@ -27,8 +27,10 @@
 #' @family Structure of Regression Functions
 #' @keywords strRegression internal
 #' @noRd
-.JacFSqWRTThetaStar <- function(betastar,
-                                rhocapx) {
+.JacFSqWRTThetaStar <- function(
+  betastar,
+  rhocapx
+) {
   rsq <- as.vector(
     x = crossprod(x = betastar, y = rhocapx %*% betastar)
   )

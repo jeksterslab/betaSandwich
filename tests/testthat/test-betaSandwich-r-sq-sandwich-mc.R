@@ -1,9 +1,7 @@
 ## ---- test-betaSandwich-r-sq-sandwich-mc
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol) {
+  FUN = function(i, text, tol) {
     testthat::skip_on_cran()
     message(text)
 

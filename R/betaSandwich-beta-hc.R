@@ -152,14 +152,16 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich std
 #' @export
-BetaHC <- function(object,
-                   type = "hc3",
-                   alpha = c(0.05, 0.01, 0.001),
-                   std_y = TRUE,
-                   std_x = NULL,
-                   g1 = 1,
-                   g2 = 1.5,
-                   k = 0.7) {
+BetaHC <- function(
+  object,
+  type = "hc3",
+  alpha = c(0.05, 0.01, 0.001),
+  std_y = TRUE,
+  std_x = NULL,
+  g1 = 1,
+  g2 = 1.5,
+  k = 0.7
+) {
   stopifnot(
     inherits(
       x = object,

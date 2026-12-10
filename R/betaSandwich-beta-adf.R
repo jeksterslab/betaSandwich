@@ -139,10 +139,12 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich std
 #' @export
-BetaADF <- function(object,
-                    alpha = c(0.05, 0.01, 0.001),
-                    std_y = TRUE,
-                    std_x = NULL) {
+BetaADF <- function(
+  object,
+  alpha = c(0.05, 0.01, 0.001),
+  std_y = TRUE,
+  std_x = NULL
+) {
   stopifnot(
     inherits(
       x = object,

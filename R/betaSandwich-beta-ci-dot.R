@@ -19,8 +19,10 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich ci internal
 #' @noRd
-.BetaCI <- function(object,
-                    alpha = NULL) {
+.BetaCI <- function(
+  object,
+  alpha = NULL
+) {
   if (is.null(x = alpha)) {
     alpha <- object$args$alpha
   }

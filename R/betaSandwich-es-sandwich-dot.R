@@ -27,12 +27,14 @@
 #' @family Beta Sandwich Functions
 #' @keywords betaSandwich internal
 #' @noRd
-.ESSandwich <- function(object,
-                        jcap,
-                        est,
-                        alpha,
-                        fun,
-                        call) {
+.ESSandwich <- function(
+  object,
+  jcap,
+  est,
+  alpha,
+  fun,
+  call
+) {
   if (object$args$type %in% c("mvn", "adf")) {
     vcov <- (1 / object$lm_process$n) * object$acov
   } else {
