@@ -1,0 +1,8 @@
+dataSets
+gammaADF
+gammaN
+linearAlgebra
+processLM
+rhoMatrix
+strRegression
+wald
