@@ -34,7 +34,7 @@
 `#> `\
 `#> loaded via a namespace (and not attached):`\
 `#> [1] compiler_4.6.2   cli_3.6.6.9000   tools_4.6.2      otel_0.3.0      `\
-`#> [5] rProject_0.0.107 knitr_1.52       xfun_0.63        rlang_1.3.0     `\
+`#> [5] rProject_0.0.108 knitr_1.52       xfun_0.63        rlang_1.3.0     `\
 `#> [9] evaluate_1.0.5`
 
 ## Packages
@@ -43,7 +43,7 @@
 `utils``::`[`installed.packages`](https://rdrr.io/r/utils/installed.packages.html)`(``)``[``, `[`c`](https://rdrr.io/r/base/c.html)`(``"Package"``, ``"Version"``)``]`\
 `#>                   Package             Version     `\
 `#> betaSandwich      "betaSandwich"      "1.1.0"     `\
-`#> rProject          "rProject"          "0.0.107"   `\
+`#> rProject          "rProject"          "0.0.108"   `\
 `#> abind             "abind"             "1.4-8"     `\
 `#> Amelia            "Amelia"            "1.8.3"     `\
 `#> arm               "arm"               "1.15-4"    `\
@@ -463,7 +463,7 @@
     #> Socket(s):                               1
     #> Stepping:                                0
     #> Frequency boost:                         enabled
-    #> CPU(s) scaling MHz:                      87%
+    #> CPU(s) scaling MHz:                      88%
     #> CPU max MHz:                             5060.9761
     #> CPU min MHz:                             1219.5129
     #> BogoMIPS:                                4990.77
@@ -498,6 +498,6 @@
 ## Memory
 
     #>                total        used        free      shared  buff/cache   available
-    #> Mem:            44Gi       6.9Gi        32Gi        13Mi       5.7Gi        37Gi
+    #> Mem:            44Gi       4.9Gi        31Gi        14Mi       9.1Gi        39Gi
     #> Swap:           22Gi          0B        22Gi
-    #> Total:          66Gi       6.9Gi        54Gi
+    #> Total:          66Gi       4.9Gi        53Gi
